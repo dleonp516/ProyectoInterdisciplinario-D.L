@@ -1,0 +1,31 @@
+.tabla-estilo {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 20px auto; /* Centra la tabla horizontalmente */
+  background-color: rgba(88, 167, 231, 0.445); /* Color más suave */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Sombra sutil para profundidad */
+  border-radius: 8px;
+  overflow: hidden; /* Asegura que los bordes redondeados se apliquen correctamente */
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.tabla-estilo th,
+.tabla-estilo td {
+  border: 1px solid #ccc;
+  padding: 12px 16px;
+  text-align: left;
+}
+
+.tabla-estilo th {
+  background-color: #2074b8b6;
+  color: white;
+  font-weight: bold;
+}
+
+.tabla-estilo tr:nth-child(even) {
+  background-color: #f2f2f2; /* Intercalado para mejor lectura */
+}
+
+.tabla-estilo tr:hover {
+  background-color: #e0f0ff; /* Resaltado al pasar el mouse */
+}
